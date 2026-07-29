@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prof. Vignesh L.S. | Ph.D. Researcher & Educator | SIH Dual Champion Mentor</title>
+    <meta name="description" content="Official Academic & Professional Portfolio of Prof. Vignesh L.S. - Assistant Professor, Researcher, Patent Holder, and Smart India Hackathon Winner Mentor.">
+    <meta name="keywords" content="Vignesh LS, Assistant Professor, Computer Science, Machine Learning, Smart India Hackathon Mentor, Anna University, Patents, Research">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Canvas Particle Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-badge">VLS</span>
+                <span class="logo-text">Vignesh<span>.L.S</span></span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="#about" class="nav-link"><i class="fa-solid fa-user-graduate"></i> About</a>
+                <a href="#trophies" class="nav-link"><i class="fa-solid fa-trophy"></i> Awards</a>
+                <a href="#research" class="nav-link"><i class="fa-solid fa-book-journal-whills"></i> Research</a>
+                <a href="#patents" class="nav-link"><i class="fa-solid fa-lightbulb"></i> Patents</a>
+                <a href="#teaching" class="nav-link"><i class="fa-solid fa-chalkboard-user"></i> Teaching</a>
+                <a href="#experience" class="nav-link"><i class="fa-solid fa-briefcase"></i> Experience</a>
+                <a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" title="Toggle Light/Dark Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="#contact" class="btn btn-sm btn-primary">Hire / Connect</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span> <i class="fa-solid fa-crosshair"></i> CLASSIFIED DOSSIER // Assistant Professor & Ph.D. Scholar
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Empowering Minds,<br>
+                        Innovating <span class="gradient-text">AI & Cloud</span> Solutions
+                    </h1>
+                    
+                    <div class="hero-typing-container">
+                        <span class="static-text">I am a&nbsp;</span>
+                        <span class="typing-text" id="typing-text"></span>
+                        <span class="cursor">&nbsp;</span>
+                    </div>
+
+                    <p class="hero-description">
+                        Seeking a challenging and growth-oriented position in an Esteemed Engineering Institution, 
+                        utilizing my 15+ years of expertise in Machine Learning, Cloud Computing, and Computer Science 
+                        education to foster world-class technical innovators.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#trophies" class="btn btn-lg btn-primary">
+                            <i class="fa-solid fa-award"></i> Explore Achievements
+                        </a>
+                        <a href="#research" class="btn btn-lg btn-outline">
+                            <i class="fa-solid fa-file-lines"></i> View Research Papers
+                        </a>
+                        <a href="https://www.lsisreviving.weebly.com" target="_blank" rel="noopener" class="btn btn-lg btn-glass">
+                            <i class="fa-solid fa-globe"></i> Educational Portal
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <span class="social-label">Connect & Share:</span>
+                        <a href="mailto:lsisreviving@gmail.com" class="social-icon" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="tel:+919865717042" class="social-icon" title="Phone"><i class="fa-solid fa-phone"></i></a>
+                        <a href="https://www.linkedin.com/" target="_blank" class="social-icon linkedin" title="LinkedIn Profile / Share"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://ispin.nscet.org/" target="_blank" class="social-icon ispin" title="Proud Founder of {i}spin (ispin.nscet.org)"><i class="fa-solid fa-rocket"></i></a>
+                        <a href="https://www.youtube.com/@InFiniteTutorials" target="_blank" class="social-icon youtube" title="YouTube Channel (In Finite Tutorials)"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.lsisreviving.weebly.com" target="_blank" class="social-icon" title="Personal Academic Website"><i class="fa-solid fa-globe"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="avatar-card-container">
+                        <div class="avatar-glow"></div>
+                        <div class="avatar-card">
+                            <div class="avatar-img-placeholder">
+                                <div class="avatar-initials">VLS</div>
+                                <div class="avatar-ring"></div>
+                            </div>
+                            <div class="avatar-info">
+                                <h3>Vignesh L.S.</h3>
+                                <p>M.E (CSE) | Ph.D (Pursuing)</p>
+                                <div class="badge-row">
+                                    <span class="mini-badge"><i class="fa-solid fa-rocket"></i> Proud Founder of {i}spin</span>
+                                    <span class="mini-badge"><i class="fa-solid fa-star"></i> 2x SIH Winner Mentor</span>
+                                    <span class="mini-badge"><i class="fa-solid fa-award"></i> Best Faculty Awardee</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badges -->
+                        <div class="floating-badge badge-1">
+                            <i class="fa-solid fa-trophy gold"></i>
+                            <div>
+                                <strong>₹2 Lakh+</strong>
+                                <span>Hackathon Prize Mentored</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-badge badge-2">
+                            <i class="fa-solid fa-rocket cyan"></i>
+                            <div>
+                                <strong>{i}spin Founder</strong>
+                                <span>Student Tech Forum</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STATS COUNTER BAR -->
+            <div class="stats-bar">
+                <div class="container stats-container">
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-plus">+</div>
+                        <div class="stat-label">Years Total Exp.</div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fa-solid fa-crown"></i></div>
+                        <div class="stat-number" data-target="2">0</div>
+                        <div class="stat-plus">x</div>
+                        <div class="stat-label">Smart India Hackathon 1st Prizes</div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fa-solid fa-file-signature"></i></div>
+                        <div class="stat-number" data-target="2">0</div>
+                        <div class="stat-label">Published Patents</div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fa-solid fa-newspaper"></i></div>
+                        <div class="stat-number" data-target="5">0</div>
+                        <div class="stat-plus">+</div>
+                        <div class="stat-label">IEEE & International Journals</div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fa-solid fa-book"></i></div>
+                        <div class="stat-number" data-target="20">0</div>
+                        <div class="stat-plus">+</div>
+                        <div class="stat-label">University Subjects Handled</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAJOR TROPHIES & ACHIEVEMENTS SPOTLIGHT -->
+        <section id="trophies" class="section section-dark">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-subtitle"><i class="fa-solid fa-trophy"></i> Hall of Fame</span>
+                    <h2 class="section-title">Remarkable <span class="gradient-text">Achievements & Awards</span></h2>
+                    <p class="section-desc">Leading students to national glory, earning state-level recognitions, and driving technical excellence.</p>
+                </div>
+
+                <div class="trophies-grid">
+                    <!-- iSPIN FOUNDER SPOTLIGHT -->
+                    <div class="trophy-card ispin-card gold-card">
+                        <div class="trophy-ribbon" style="background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #321e48;">Founder</div>
+                        <div class="trophy-header">
+                            <div class="trophy-icon" style="background: rgba(101, 220, 213, 0.15); color: var(--primary);"><i class="fa-solid fa-rocket"></i></div>
+                            <div>
+                                <span class="trophy-tag">{i}spin — Student Tech Forum</span>
+                                <h3>Proud Founder of {i}spin</h3>
+                            </div>
+                        </div>
+                        <p class="trophy-body">
+                            Founded <strong>{i}spin (Innovative Software Product Industry of NSCET)</strong> — an elite student-engineered technical organization at NSCET building customized software applications, institution-deployed ERP systems, and contest solutions since 2021.
+                        </p>
+                        <div class="trophy-footer">
+                            <a href="https://ispin.nscet.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                <i class="fa-solid fa-up-right-from-square"></i> Visit ispin.nscet.org
+                            </a>
+                            <span class="pill"><i class="fa-solid fa-microchip"></i> Student-Engineered. Always Operational.</span>
+                        </div>
+                    </div>
+
+                    <!-- SIH 2023 -->
+                    <div class="trophy-card gold-card">
+                        <div class="trophy-ribbon">National Champion</div>
+                        <div class="trophy-header">
+                            <div class="trophy-icon"><i class="fa-solid fa-trophy"></i></div>
+                            <div>
+                                <span class="trophy-tag">Smart India Hackathon 2023</span>
+                                <h3>1st Prize Winner Mentor (₹1,00,000)</h3>
+                            </div>
+                        </div>
+                        <p class="trophy-body">
+                            Mentored <strong>Team TechTitans3</strong> to win the First Prize (Cash Reward: ₹1 Lakh) at SIH 2023. 
+                            Guided the development of <strong>"EcoTrack"</strong>, a real-time web portal for the 
+                            <em>Ministry of Environment</em> to track and promote LiFE (Lifestyle for Environment) activities.
+                        </p>
+                        <div class="trophy-footer">
+                            <span class="pill"><i class="fa-solid fa-users"></i> Team TechTitans3</span>
+                            <span class="pill"><i class="fa-solid fa-indian-rupee-sign"></i> ₹1,00,000 Prize</span>
+                            <span class="pill"><i class="fa-solid fa-building"></i> Ministry of Environment</span>
+                        </div>
+                    </div>
+
+                    <!-- SIH 2022 -->
+                    <div class="trophy-card gold-card">
+                        <div class="trophy-ribbon">National Champion</div>
+                        <div class="trophy-header">
+                            <div class="trophy-icon"><i class="fa-solid fa-award"></i></div>
+                            <div>
+                                <span class="trophy-tag">Smart India Hackathon 2022</span>
+                                <h3>1st Prize Winner Mentor (₹1,00,000)</h3>
+                            </div>
+                        </div>
+                        <p class="trophy-body">
+                            Mentored <strong>Team Halaqat</strong> to secure First Prize (Cash Reward: ₹1 Lakh) at SIH 2022. 
+                            Architected an innovative NLP, AI, and IoT hybrid solution bridging educational gaps for 
+                            vernacular-medium students aligned with NEP 2020.
+                        </p>
+                        <div class="trophy-footer">
+                            <span class="pill"><i class="fa-solid fa-users"></i> Team Halaqat</span>
+                            <span class="pill"><i class="fa-solid fa-indian-rupee-sign"></i> ₹1,00,000 Prize</span>
+                            <span class="pill"><i class="fa-solid fa-brain"></i> NLP + AI + IoT</span>
+                        </div>
+                    </div>
+
+                    <!-- STATE FACULTY AWARD -->
+                    <div class="trophy-card state-card">
+                        <div class="trophy-header">
+                            <div class="trophy-icon"><i class="fa-solid fa-medal"></i></div>
+                            <div>
+                                <span class="trophy-tag">World Youth Federation</span>
+                                <h3>State Level "Best Faculty Award"</h3>
+                            </div>
+                        </div>
+                        <p class="trophy-body">
+                            Honored with the prestigious <strong>State Level Best Faculty Award for the Academic Year 2023-2024</strong> 
+                            at Chennai by the World Youth Federation in recognition of outstanding teaching methodology and mentorship.
+                        </p>
+                        <div class="trophy-footer">
+                            <span class="pill"><i class="fa-solid fa-calendar"></i> AY 2023-2024</span>
+                            <span class="pill"><i class="fa-solid fa-location-dot"></i> Chennai, TN</span>
+                        </div>
+                    </div>
+
+                    <!-- HACKATHON RUNNER 2024 -->
+                    <div class="trophy-card">
+                        <div class="trophy-header">
+                            <div class="trophy-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                            <div>
+                                <span class="trophy-tag">NSCET Hackathon 2024</span>
+                                <h3>Runner Prize Mentor (₹5,000)</h3>
+                            </div>
+                        </div>
+                        <p class="trophy-body">
+                            Mentored student team securing cash prize for developing an AI/NLP system for 
+                            <em>"Translation of Audio/Video sources through Natural Language Processing"</em>.
+                        </p>
+                        <div class="trophy-footer">
+                            <span class="pill"><i class="fa-solid fa-language"></i> Audio/Video NLP</span>
+                        </div>
+                    </div>
+
+                    <!-- BEST PAPER & TECHNICAL TRAINER -->
+                    <div class="trophy-card">
+                        <div class="trophy-header">
+                            <div class="trophy-icon"><i class="fa-solid fa-certificate"></i></div>
+                            <div>
+                                <span class="trophy-tag">Solamalai College of Engineering</span>
+                                <h3>Best Paper & Technical Trainer Awards</h3>
+                            </div>
+                        </div>
+                        <p class="trophy-body">
+                            Awarded <strong>Best Paper Award</strong> for <em>"Sign Language Recognition using CNN and LDA"</em> at International Conference. 
+                            Recognized as <strong>Best Technical Trainer</strong> on Placement Day at NSCET.
+                        </p>
+                        <div class="trophy-footer">
+                            <span class="pill"><i class="fa-solid fa-microchip"></i> CNN + LDA</span>
+                            <span class="pill"><i class="fa-solid fa-user-check"></i> Best Trainer</span>
+                        </div>
+                    </div>
+
+                    <!-- YOUTUBE & VERNACULAR EDUCATION -->
+                    <div class="trophy-card youtube-card">
+                        <div class="trophy-header">
+                            <div class="trophy-icon youtube"><i class="fa-brands fa-youtube"></i></div>
+                            <div>
+                                <span class="trophy-tag">Vernacular Tech Mission</span>
+                                <h3>"In Finite Tutorials" Channel</h3>
+                            </div>
+                        </div>
+                        <p class="trophy-body">
+                            Created and maintaining a dedicated YouTube learning channel with <strong>100+ Subscribers</strong> 
+                            providing quality engineering education in vernacular language to enhance student self-learning.
+                        </p>
+                        <div class="trophy-footer">
+                            <a href="https://www.youtube.com/@InFiniteTutorials" target="_blank" class="btn btn-sm btn-primary">
+                                <i class="fa-brands fa-youtube"></i> Visit Channel
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT & ACADEMICS SECTION -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="grid grid-2 align-center">
+                    <div class="about-info">
+                        <span class="section-subtitle"><i class="fa-solid fa-user"></i> Academic Profile</span>
+                        <h2 class="section-title">Dedicated Educator & <span class="gradient-text">Research Scholar</span></h2>
+                        
+                        <p class="lead-text">
+                            With 15+ years of overall academic and professional technical experience, 
+                            I bridge theoretical Computer Science concepts with practical industry applications.
+                        </p>
+                        
+                        <p>
+                            Currently pursuing my Ph.D. at Anna University, Chennai, focusing on Machine Learning applications, 
+                            Medical Image Segmentation, and Cloud Security. I am passionate about mentoring students for national hackathons, 
+                            founding student innovation hubs (iSPIN), and driving institutional growth.
+                        </p>
+
+                        <div class="bio-details-grid">
+                            <div class="bio-item">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <div>
+                                    <strong>Qualification:</strong>
+                                    <span>M.E (CSE), Ph.D (Pursuing)</span>
+                                </div>
+                            </div>
+                            <div class="bio-item">
+                                <i class="fa-solid fa-university"></i>
+                                <div>
+                                    <strong>Affiliation:</strong>
+                                    <span>Anna University, Chennai</span>
+                                </div>
+                            </div>
+                            <div class="bio-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <strong>Email:</strong>
+                                    <span>lsisreviving@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="bio-item">
+                                <i class="fa-brands fa-youtube"></i>
+                                <div>
+                                    <strong>YouTube Channel:</strong>
+                                    <span>In Finite Tutorials</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ACADEMIC QUALIFICATIONS CARDS -->
+                    <div class="academic-cards">
+                        <h3 class="subsection-title"><i class="fa-solid fa-graduation-cap"></i> Academic Qualifications</h3>
+                        
+                        <div class="academic-card active-card">
+                            <div class="acad-year">Present</div>
+                            <div class="acad-content">
+                                <h4>Ph.D. in Computer Science & Engineering</h4>
+                                <p class="acad-univ"><i class="fa-solid fa-university"></i> Anna University, Chennai</p>
+                                <span class="status-pill status-pursuing">Status: Pursuing</span>
+                            </div>
+                        </div>
+
+                        <div class="academic-card">
+                            <div class="acad-year">2014</div>
+                            <div class="acad-content">
+                                <h4>M.E. in Computer Science & Engineering</h4>
+                                <p class="acad-univ"><i class="fa-solid fa-university"></i> Anna University of Technology, Madurai</p>
+                                <div class="acad-score">
+                                    <span class="score-badge">CGPA: 7.74</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="academic-card">
+                            <div class="acad-year">2009</div>
+                            <div class="acad-content">
+                                <h4>B.E. in Computer Science & Engineering</h4>
+                                <p class="acad-univ"><i class="fa-solid fa-university"></i> Bharath Niketan Engg. College, Aundipatty (Anna Univ)</p>
+                                <div class="acad-score">
+                                    <span class="score-badge">75% (First Class)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PATENTS & RESEARCH INNOVATIONS SECTION -->
+        <section id="patents" class="section section-dark">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-lightbulb"></i> Intellectual Property</span>
+                    <h2 class="section-title">Published <span class="gradient-text">Patents</span></h2>
+                    <p class="section-desc">Pioneering inventions in Artificial Intelligence, Environmental Control, and Smart Traffic Management.</p>
+                </div>
+
+                <div class="grid grid-2">
+                    <!-- PATENT 1 -->
+                    <div class="patent-card">
+                        <div class="patent-header">
+                            <span class="patent-badge"><i class="fa-solid fa-shield-halved"></i> Published Patent</span>
+                            <span class="patent-number">File No: 202441015598</span>
+                        </div>
+                        <h3>AI-Powered Environmental Pollution Control System for Smart Cities</h3>
+                        <p>
+                            An intelligent real-time pollution monitoring and dynamic abatement framework using IoT sensor networks, 
+                            predictive ML modeling, and automated municipal control triggers designed for modern urban centers.
+                        </p>
+                        <div class="patent-tags">
+                            <span><i class="fa-solid fa-microchip"></i> Artificial Intelligence</span>
+                            <span><i class="fa-solid fa-leaf"></i> Smart Environment</span>
+                            <span><i class="fa-solid fa-network-wired"></i> IoT Sensors</span>
+                        </div>
+                    </div>
+
+                    <!-- PATENT 2 -->
+                    <div class="patent-card">
+                        <div class="patent-header">
+                            <span class="patent-badge"><i class="fa-solid fa-shield-halved"></i> Published Patent</span>
+                            <span class="patent-number">File No: 202541054875</span>
+                        </div>
+                        <h3>Machine Learning-Based Traffic Shaping For Enhanced Communication Efficiency</h3>
+                        <p>
+                            Advanced traffic analysis algorithm that predicts packet congestion, optimizes bandwidth allocation dynamically, 
+                            and minimizes communication latency across high-throughput network architectures.
+                        </p>
+                        <div class="patent-tags">
+                            <span><i class="fa-solid fa-brain"></i> Machine Learning</span>
+                            <span><i class="fa-solid fa-wifi"></i> Traffic Shaping</span>
+                            <span><i class="fa-solid fa-signal"></i> Network Efficiency</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESEARCH PUBLICATIONS SECTION -->
+        <section id="research" class="section">
+            <div class="container">
+                <div class="section-header flex-header">
+                    <div>
+                        <span class="section-subtitle"><i class="fa-solid fa-book-journal-whills"></i> Publications</span>
+                        <h2 class="section-title">Journals & <span class="gradient-text">Conference Papers</span></h2>
+                    </div>
+
+                    <div class="filter-tabs" id="pub-filters">
+                        <button class="filter-btn active" data-filter="all">All Papers</button>
+                        <button class="filter-btn" data-filter="ieee">IEEE</button>
+                        <button class="filter-btn" data-filter="ml">AI / ML</button>
+                        <button class="filter-btn" data-filter="cloud">Cloud & Security</button>
+                    </div>
+                </div>
+
+                <div class="publications-list" id="publications-list">
+                    <!-- PUB 1: IEEE ICCAMS 2023 -->
+                    <div class="pub-card" data-category="ieee ml">
+                        <div class="pub-type-badge ieee">IEEE Conference</div>
+                        <div class="pub-content">
+                            <span class="pub-year">2023</span>
+                            <h3 class="pub-title">Alzheimer’s Disease Detection using Multi-Atlas Segmentation Based on Temporal Group Sparse Regression</h3>
+                            <p class="pub-venue"><i class="fa-solid fa-building-columns"></i> 2023 International Conference on New Frontiers in Communication, Automation, Management and Security (ICCAMS)</p>
+                            <div class="pub-authors">
+                                <i class="fa-solid fa-users"></i> Contributors: K. Velkumar, B. Subramanian Chokkalingam, Dr. A. Solairaj, <strong>L. S. Vignesh</strong>
+                            </div>
+                            <div class="pub-actions">
+                                <span class="doi-tag"><i class="fa-solid fa-link"></i> DOI: 10.1109/iccams60113.2023.10526013</span>
+                                <button class="btn btn-xs btn-outline open-modal-btn" data-paper="paper1">Abstract & Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PUB 2: IEEE ICONAT 2024 -->
+                    <div class="pub-card" data-category="ieee cloud">
+                        <div class="pub-type-badge ieee">IEEE Conference</div>
+                        <div class="pub-content">
+                            <span class="pub-year">2024</span>
+                            <h3 class="pub-title">Optimizing Resource Management and Data Security in Cloud Computing Environments</h3>
+                            <p class="pub-venue"><i class="fa-solid fa-building-columns"></i> 2024 3rd International Conference for Advancement in Technology (ICONAT 2024)</p>
+                            <div class="pub-authors">
+                                <i class="fa-solid fa-users"></i> Contributor: <strong>L. S. Vignesh</strong>
+                            </div>
+                            <div class="pub-actions">
+                                <span class="doi-tag"><i class="fa-solid fa-cloud"></i> Cloud Security & Optimization</span>
+                                <button class="btn btn-xs btn-outline open-modal-btn" data-paper="paper2">Abstract & Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PUB 3: IEEE ISCO 2016 -->
+                    <div class="pub-card" data-category="ieee cloud">
+                        <div class="pub-type-badge ieee">IEEE Conference</div>
+                        <div class="pub-content">
+                            <span class="pub-year">2016</span>
+                            <h3 class="pub-title">Keyloggers Software Detection Techniques</h3>
+                            <p class="pub-venue"><i class="fa-solid fa-building-columns"></i> 2016 10th International Conference on Intelligent Systems and Control (ISCO)</p>
+                            <div class="pub-authors">
+                                <i class="fa-solid fa-users"></i> Contributors: A. Solairaj, S. C. Prabanand, J. Mathalairaj, C. Prathap, <strong>L. S. Vignesh</strong>
+                            </div>
+                            <div class="pub-actions">
+                                <span class="doi-tag"><i class="fa-solid fa-link"></i> DOI: 10.1109/isco.2016.7726880</span>
+                                <button class="btn btn-xs btn-outline open-modal-btn" data-paper="paper3">Abstract & Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PUB 4: IJAER 2015 -->
+                    <div class="pub-card" data-category="cloud">
+                        <div class="pub-type-badge journal">International Journal</div>
+                        <div class="pub-content">
+                            <span class="pub-year">2015</span>
+                            <h3 class="pub-title">Tri-Sec for Files using AWS</h3>
+                            <p class="pub-venue"><i class="fa-solid fa-book-open"></i> International Journal of Applied Engineering and Research (IJAER)</p>
+                            <div class="pub-authors">
+                                <i class="fa-solid fa-users"></i> Contributor: <strong>L. S. Vignesh</strong>
+                            </div>
+                            <div class="pub-actions">
+                                <span class="doi-tag"><i class="fa-brands fa-aws"></i> AWS Cloud Security</span>
+                                <button class="btn btn-xs btn-outline open-modal-btn" data-paper="paper4">Abstract & Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PUB 5: IJNS -->
+                    <div class="pub-card" data-category="ml">
+                        <div class="pub-type-badge journal">Scopus/Indexed Journal</div>
+                        <div class="pub-content">
+                            <span class="pub-year">Journal</span>
+                            <h3 class="pub-title">Machine Learning Based Epilepsy Detection Using EEG Data</h3>
+                            <p class="pub-venue"><i class="fa-solid fa-heart-pulse"></i> Indian Journal of Natural Sciences</p>
+                            <div class="pub-authors">
+                                <i class="fa-solid fa-users"></i> Contributor: <strong>L. S. Vignesh</strong>
+                            </div>
+                            <div class="pub-actions">
+                                <span class="doi-tag"><i class="fa-solid fa-wave-square"></i> EEG Signal Processing & ML</span>
+                                <button class="btn btn-xs btn-outline open-modal-btn" data-paper="paper5">Abstract & Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUBJECTS HANDLED CATALOG -->
+        <section id="teaching" class="section section-dark">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-chalkboard-user"></i> Pedagogical Experience</span>
+                    <h2 class="section-title">Subjects <span class="gradient-text">Handled Catalog</span></h2>
+                    <p class="section-desc">Over 20 Anna University theory & laboratory courses taught across 15+ academic years.</p>
+                </div>
+
+                <!-- Search & Filters for Subjects -->
+                <div class="subject-controls">
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="subject-search" placeholder="Search subject name or course code (e.g. Machine Learning, CS8792)...">
+                    </div>
+
+                    <div class="subject-filters" id="subject-category-filters">
+                        <button class="subj-filter-btn active" data-cat="all">All Courses</button>
+                        <button class="subj-filter-btn" data-cat="ai-ds">AI, ML & Data Science</button>
+                        <button class="subj-filter-btn" data-cat="security">Security & Cloud</button>
+                        <button class="subj-filter-btn" data-cat="core">Core CS & Programming</button>
+                    </div>
+                </div>
+
+                <div class="subjects-grid" id="subjects-grid">
+                    <!-- AD3491 -->
+                    <div class="subject-card" data-cat="ai-ds">
+                        <div class="subj-code">AD3491</div>
+                        <h4>Fundamentals of Data Science and Analytics</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2023-2024, 2024-2025</span>
+                        <span class="cat-tag tag-ai">AI & Data Science</span>
+                    </div>
+
+                    <!-- AL3451 -->
+                    <div class="subject-card" data-cat="ai-ds">
+                        <div class="subj-code">AL3451</div>
+                        <h4>Machine Learning</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2023-2024</span>
+                        <span class="cat-tag tag-ai">AI & Data Science</span>
+                    </div>
+
+                    <!-- CS3352 -->
+                    <div class="subject-card" data-cat="ai-ds">
+                        <div class="subj-code">CS3352</div>
+                        <h4>Foundations of Data Science</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2022-2023</span>
+                        <span class="cat-tag tag-ai">AI & Data Science</span>
+                    </div>
+
+                    <!-- AD3391 -->
+                    <div class="subject-card" data-cat="ai-ds">
+                        <div class="subj-code">AD3391</div>
+                        <h4>Database Design and Management</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2023-2024, 2024-2025</span>
+                        <span class="cat-tag tag-ai">AI & Data Science</span>
+                    </div>
+
+                    <!-- CW3551 -->
+                    <div class="subject-card" data-cat="security">
+                        <div class="subj-code">CW3551</div>
+                        <h4>Data and Information Security</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2024-2025</span>
+                        <span class="cat-tag tag-sec">Security & Cloud</span>
+                    </div>
+
+                    <!-- CS8792 -->
+                    <div class="subject-card" data-cat="security">
+                        <div class="subj-code">CS8792</div>
+                        <h4>Cryptography & Network Security</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2015-2016, 2016-2017, 2017-2018</span>
+                        <span class="cat-tag tag-sec">Security & Cloud</span>
+                    </div>
+
+                    <!-- CS8791 -->
+                    <div class="subject-card" data-cat="security">
+                        <div class="subj-code">CS8791</div>
+                        <h4>Cloud Computing</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2013-2014, 2020-2021</span>
+                        <span class="cat-tag tag-sec">Security & Cloud</span>
+                    </div>
+
+                    <!-- CS6703 -->
+                    <div class="subject-card" data-cat="security">
+                        <div class="subj-code">CS6703</div>
+                        <h4>Grid and Cloud Computing</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2013-2014</span>
+                        <span class="cat-tag tag-sec">Security & Cloud</span>
+                    </div>
+
+                    <!-- CS8074 -->
+                    <div class="subject-card" data-cat="security">
+                        <div class="subj-code">CS8074 / CS6004</div>
+                        <h4>Cyber Forensics</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2018-2019, 2019-2020</span>
+                        <span class="cat-tag tag-sec">Security & Cloud</span>
+                    </div>
+
+                    <!-- GE8151 -->
+                    <div class="subject-card" data-cat="core">
+                        <div class="subj-code">GE8151</div>
+                        <h4>Problem Solving and Python Programming</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2013-14, 2019-20, 2021-22, 2022-23, 2023-24</span>
+                        <span class="cat-tag tag-core">Core & Programming</span>
+                    </div>
+
+                    <!-- CS8603 -->
+                    <div class="subject-card" data-cat="core">
+                        <div class="subj-code">CS8603</div>
+                        <h4>Distributed Systems</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2015-16, 2016-17, 2022-23, 2023-24</span>
+                        <span class="cat-tag tag-core">Core & Programming</span>
+                    </div>
+
+                    <!-- CS1301 -->
+                    <div class="subject-card" data-cat="core">
+                        <div class="subj-code">CS1301 / CS6492</div>
+                        <h4>Database Management Systems</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2010-11, 2013-14, 2014-15</span>
+                        <span class="cat-tag tag-core">Core & Programming</span>
+                    </div>
+
+                    <!-- DESIGN & ANALYSIS OF ALGORITHM -->
+                    <div class="subject-card" data-cat="core">
+                        <div class="subj-code">CS-CORE</div>
+                        <h4>Design and Analysis of Algorithm</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2009-2010</span>
+                        <span class="cat-tag tag-core">Core & Programming</span>
+                    </div>
+
+                    <!-- DATA STRUCTURES -->
+                    <div class="subject-card" data-cat="core">
+                        <div class="subj-code">CS-CORE</div>
+                        <h4>Data Structures</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2010-2011</span>
+                        <span class="cat-tag tag-core">Core & Programming</span>
+                    </div>
+
+                    <!-- HUMAN COMPUTER INTERACTION -->
+                    <div class="subject-card" data-cat="ai-ds">
+                        <div class="subj-code">CS6008</div>
+                        <h4>Human Computer Interaction</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2016-2017, 2017-2018</span>
+                        <span class="cat-tag tag-ai">AI & UX</span>
+                    </div>
+
+                    <!-- GEOGRAPHIC INFORMATION SYSTEMS -->
+                    <div class="subject-card" data-cat="core">
+                        <div class="subj-code">OCE552</div>
+                        <h4>Geographic Information Systems</h4>
+                        <span class="subj-years"><i class="fa-solid fa-clock-rotate-left"></i> 2018-2019, 2019-2020</span>
+                        <span class="cat-tag tag-core">Interdisciplinary</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAREER EXPERIENCE TIMELINE -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-briefcase"></i> Professional Journey</span>
+                    <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+                    <p class="section-desc">15+ years of overall academic and software engineering industry experience.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- EXP 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> July 2013 – Present (13+ Years @ NSCET | 15+ Years Total)</span>
+                            <h3>Assistant Professor</h3>
+                            <h4 class="timeline-company"><i class="fa-solid fa-building-columns"></i> Nadar Saraswathi College of Engineering & Technology (NSCET)</h4>
+                            <ul class="timeline-duties">
+                                <li>Delivering university lectures across 20+ specialized Computer Science & Data Science courses.</li>
+                                <li>Founder of <strong>iSPIN (Innovative Software Industry of NSCET)</strong> at department level to foster student software projects.</li>
+                                <li>Served as <strong>Placement Cell Co-ordinator (2014-2016)</strong> & <strong>Fine Arts Cell Co-ordinator</strong> organizing annual cultural fest WAVES.</li>
+                                <li>Developer & Administrator of official college website (<a href="http://www.nscet.org" target="_blank">www.nscet.org</a>).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- EXP 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> June 2012 – March 2013</span>
+                            <h3>Software Developer</h3>
+                            <h4 class="timeline-company"><i class="fa-solid fa-code"></i> Effyiss Software Technologies</h4>
+                            <ul class="timeline-duties">
+                                <li>Engineered enterprise software applications using <strong>C#.NET, SQL Server 2005</strong>, and Windows OS.</li>
+                                <li>Built <em>Employee Task and Management System</em> featuring clock-in tracking and admin reporting.</li>
+                                <li>Developed <em>Educational Consultancy Management System</em> for managing student admissions in India and abroad.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- EXP 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> Aug 2010 – May 2012 (2 Years)</span>
+                            <h3>Lecturer – CSE Department</h3>
+                            <h4 class="timeline-company"><i class="fa-solid fa-building-columns"></i> Theni Kammavar Sangam College Of Technology</h4>
+                            <ul class="timeline-duties">
+                                <li>Handled Database Management Systems, Data Structures, and Fundamentals of Computing.</li>
+                                <li>Guided undergraduate project teams and organized departmental workshops.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- EXP 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> Aug 2009 – July 2010 (1 Year)</span>
+                            <h3>Lecturer – IT Department</h3>
+                            <h4 class="timeline-company"><i class="fa-solid fa-building-columns"></i> Bharath Niketan Engineering College</h4>
+                            <ul class="timeline-duties">
+                                <li>Taught Object Oriented Analysis & Design and Design & Analysis of Algorithms.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNICAL SKILLS & PROJECTS MATRIX -->
+        <section id="skills" class="section section-dark">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-layer-group"></i> Competencies</span>
+                    <h2 class="section-title">Technical <span class="gradient-text">Skills & Projects</span></h2>
+                </div>
+
+                <div class="grid grid-2">
+                    <!-- SKILLS MATRIX -->
+                    <div class="skills-box">
+                        <h3 class="subsection-title"><i class="fa-solid fa-code"></i> Technical Stack</h3>
+
+                        <div class="skill-group">
+                            <div class="skill-title">
+                                <span><i class="fa-brands fa-python"></i> Python & AI/ML Libraries</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+                        </div>
+
+                        <div class="skill-group">
+                            <div class="skill-title">
+                                <span><i class="fa-solid fa-database"></i> Databases (SQL Server, Oracle, PostgreSQL)</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 88%;"></div></div>
+                        </div>
+
+                        <div class="skill-group">
+                            <div class="skill-title">
+                                <span><i class="fa-solid fa-cloud"></i> Cloud Computing & AWS</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                        </div>
+
+                        <div class="skill-group">
+                            <div class="skill-title">
+                                <span><i class="fa-solid fa-terminal"></i> C & C++ Programming</span>
+                                <span>82%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 82%;"></div></div>
+                        </div>
+
+                        <div class="skill-group">
+                            <div class="skill-title">
+                                <span><i class="fa-solid fa-cubes"></i> IDEs (VS Code, PyCharm, Visual Studio)</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 92%;"></div></div>
+                        </div>
+
+                        <h3 class="subsection-title margin-top"><i class="fa-solid fa-brain"></i> Research Interests</h3>
+                        <div class="chip-container">
+                            <span class="chip"><i class="fa-solid fa-robot"></i> Machine Learning</span>
+                            <span class="chip"><i class="fa-solid fa-seedling"></i> Plant Disease Detection</span>
+                            <span class="chip"><i class="fa-solid fa-notes-medical"></i> AI in Healthcare</span>
+                            <span class="chip"><i class="fa-solid fa-lock"></i> Cybersecurity</span>
+                            <span class="chip"><i class="fa-solid fa-key"></i> Data Encryption</span>
+                        </div>
+                    </div>
+
+                    <!-- MENTORED & INSTITUTIONAL SOFTWARE PROJECTS -->
+                    <div class="projects-box">
+                        <h3 class="subsection-title"><i class="fa-solid fa-users-gear"></i> Mentored Software Projects</h3>
+                        
+                        <div class="project-list">
+                            <div class="project-item">
+                                <div class="proj-icon"><i class="fa-solid fa-school-flag"></i></div>
+                                <div>
+                                    <h4>Campus ERP System</h4>
+                                    <p>Mentored & developed a comprehensive campus enterprise portal for student academic records, faculty workflows, and department management.</p>
+                                </div>
+                            </div>
+
+                            <div class="project-item">
+                                <div class="proj-icon"><i class="fa-solid fa-globe"></i></div>
+                                <div>
+                                    <h4>NSCET Official Website</h4>
+                                    <p>Mentored student team for designing, developing, and administering <a href="http://www.nscet.org" target="_blank">www.nscet.org</a>.</p>
+                                </div>
+                            </div>
+
+                            <div class="project-item">
+                                <div class="proj-icon"><i class="fa-solid fa-user-gear"></i></div>
+                                <div>
+                                    <h4>Class InCharge Management System</h4>
+                                    <p>Automated portal for academic tracking, attendance, and student performance analytics.</p>
+                                </div>
+                            </div>
+
+                            <div class="project-item">
+                                <div class="proj-icon"><i class="fa-solid fa-book-bookmark"></i></div>
+                                <div>
+                                    <h4>Library Management System (LMS)</h4>
+                                    <p>Comprehensive book issuance, cataloging, and digital library tracker.</p>
+                                </div>
+                            </div>
+
+                            <div class="project-item">
+                                <div class="proj-icon"><i class="fa-solid fa-bus"></i></div>
+                                <div>
+                                    <h4>Transport & Event Management Systems</h4>
+                                    <p>Systems for campus route allocation, cultural fest (WAVES), and hackathon coordination.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-subtitle"><i class="fa-solid fa-paper-plane"></i> Get In Touch</span>
+                    <h2 class="section-title">Let's <span class="gradient-text">Connect & Collaborate</span></h2>
+                    <p class="section-desc">Open for research collaborations, guest lectures, technical workshops, and institutional roles.</p>
+                </div>
+
+                <div class="grid grid-2">
+                    <!-- CONTACT CARDS -->
+                    <div class="contact-info-cards">
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Address</h4>
+                                <a href="mailto:lsisreviving@gmail.com">lsisreviving@gmail.com</a>
+                                <p class="contact-sub">Primary contact for academic & research queries</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4>Phone / WhatsApp</h4>
+                                <a href="tel:+919865717042">+91 98657 17042</a>
+                                <p class="contact-sub">Available during working hours</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fa-brands fa-youtube"></i></div>
+                            <div>
+                                <h4>YouTube Channel</h4>
+                                <a href="https://www.youtube.com/@InFiniteTutorials" target="_blank">In Finite Tutorials</a>
+                                <p class="contact-sub">Vernacular engineering tutorials & self-learning</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fa-solid fa-rocket"></i></div>
+                            <div>
+                                <h4>{i}spin Student Tech Forum</h4>
+                                <a href="https://ispin.nscet.org/" target="_blank">ispin.nscet.org</a>
+                                <p class="contact-sub">Official Student Organization Portal</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fa-solid fa-globe"></i></div>
+                            <div>
+                                <h4>Educational Website</h4>
+                                <a href="https://www.lsisreviving.weebly.com" target="_blank">www.lsisreviving.weebly.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DIRECT QUICK MESSAGE FORM -->
+                    <div class="contact-form-box">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="sender-name">Your Name</label>
+                                <input type="text" id="sender-name" required placeholder="Dr. / Prof. / Mr. / Ms. Name">
+                            </div>
+                            <div class="form-group">
+                                <label for="sender-email">Your Email</label>
+                                <input type="email" id="sender-email" required placeholder="name@institution.edu / gmail.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="sender-subject">Subject</label>
+                                <input type="text" id="sender-subject" required placeholder="Research Collaboration / Guest Lecture / Query">
+                            </div>
+                            <div class="form-group">
+                                <label for="sender-message">Message</label>
+                                <textarea id="sender-message" rows="4" required placeholder="Type your message here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h3>Vignesh L.S.</h3>
+                <p>Assistant Professor | Researcher | Innovation Mentor</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#trophies">Achievements</a>
+                <a href="#research">Research</a>
+                <a href="#patents">Patents</a>
+                <a href="#teaching">Teaching</a>
+            </div>
+
+            <div class="footer-copy">
+                <p>&copy; 2026 Prof. Vignesh L.S. All Rights Reserved. Crafted by me, powered by modern web standards.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL POPUP FOR PUBLICATION DETAILS -->
+    <div class="modal" id="paper-modal" aria-hidden="true">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div id="modal-body">
+                <!-- Dynamic Content Injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button class="back-to-top" id="back-to-top" title="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
