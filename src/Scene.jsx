@@ -295,6 +295,7 @@ export default function Experience() {
     const done = () => {
       if (!alive) return
       setWarm(false)
+      window.__sceneReady = true
       window.dispatchEvent(new Event('scene-ready'))
     }
     const timer = setTimeout(done, 5000)

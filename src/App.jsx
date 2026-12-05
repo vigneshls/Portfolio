@@ -12,7 +12,7 @@ const webgl = hasWebGL()
 class Boundary extends Component {
   state = { failed: false }
   static getDerivedStateFromError() { return { failed: true } }
-  componentDidCatch(e) { console.error('3D layer failed:', e); window.dispatchEvent(new Event('scene-ready')) }
+  componentDidCatch(e) { console.error('3D layer failed:', e); window.__sceneReady = true; window.dispatchEvent(new Event('scene-ready')) }
   render() { return this.state.failed ? null : this.props.children }
 }
 
@@ -28,8 +28,9 @@ function Preloader() {
       gsap.to(root.current, { opacity: 0, delay: 0.45, duration: 0.6, onComplete: () => root.current && (root.current.style.display = 'none') })
     }
     window.addEventListener('scene-ready', finish, { once: true })
-    if (!webgl) finish()
-    return () => { window.removeEventListener('scene-ready', finish); tween.kill() }
+    if (!webgl || window.__sceneReady) finish()
+    const hard = setTimeout(finish, 8000) // never leave the loader up
+    return () => { clearTimeout(hard); window.removeEventListener('scene-ready', finish); tween.kill() }
   }, [])
   return (
     <div className="preloader" ref={root} role="status" aria-label="Loading">
