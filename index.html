@@ -10,7 +10,26 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main id="boot" style="font-family:system-ui,sans-serif;max-width:46rem;margin:12vh auto;padding:0 1.5rem;color:#0f172a">
+        <h1 style="font-size:2.4rem;margin:0 0 .5rem">Vignesh L.S.</h1>
+        <p style="font-size:1.1rem;margin:0 0 .5rem"><b>Assistant Professor and Head, Faculty of Computing</b><br />Ph.D. Scholar, Quantum Computing and Post-Quantum Cryptography</p>
+        <p style="color:#475569">NSCET, Theni, Tamil Nadu, India &middot; <a href="mailto:lsisreviving@gmail.com">lsisreviving@gmail.com</a> &middot; <a href="https://github.com/vigneshls">github.com/vigneshls</a></p>
+        <p id="boot-msg" style="color:#64748b;font-size:.9rem">Loading portfolio...</p>
+      </main>
+    </div>
+    <script>
+      window.addEventListener('error', function (e) {
+        if (window.__mounted) return;
+        var m = document.getElementById('boot-msg');
+        if (m) m.textContent = 'Could not start the 3D portfolio: ' + (e.message || ('failed to load ' + ((e.target && (e.target.src || e.target.href)) || 'a file')));
+      }, true);
+      window.addEventListener('unhandledrejection', function (e) {
+        if (window.__mounted) return;
+        var m = document.getElementById('boot-msg');
+        if (m) m.textContent = 'Could not start the 3D portfolio: ' + (e.reason && e.reason.message || e.reason);
+      });
+    </script>
     <noscript>
       <main style="padding:2rem;font-family:sans-serif;max-width:46rem">
         <h1>Vignesh L.S.</h1>
