@@ -6,15 +6,15 @@ export const store = {
   tier: { name: 'high', dpr: [1, 2], aa: true, count: 1 },
 }
 
+// Vivid, saturated palette for the 3D scene.
 export const COLORS = {
-  bg: '#f4f7fc',
-  blue: '#2563eb',
-  violet: '#7c3aed',
-  teal: '#0d9488',
-  orange: '#f97316',
-  pink: '#ec4899',
-  amber: '#f59e0b',
-  slate: '#94a3b8',
+  cyan: '#00e5ff',
+  magenta: '#ff2fd1',
+  yellow: '#ffd400',
+  lime: '#b6ff3b',
+  orange: '#ff7a1a',
+  violet: '#a24bff',
+  blue: '#3d7bff',
 }
 
 export function detectTier() {

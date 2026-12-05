@@ -17,14 +17,15 @@ export const SECTIONS = [
   { id: 'home', label: 'Home' },
   { id: 'journey', label: 'Journey' },
   { id: 'research', label: 'Research' },
-  { id: 'software', label: 'Software' },
-  { id: 'impact', label: 'Impact' },
+  { id: 'teaching', label: 'Teaching' },
+  { id: 'leadership', label: 'Leadership' },
+  { id: 'recognition', label: 'Recognition' },
   { id: 'contact', label: 'Contact' },
 ]
 
 export const STATS = [
   { value: 15, suffix: '+', label: 'years teaching' },
-  { value: 11, suffix: '', label: 'institutional platforms' },
+  { value: 11, suffix: '', label: 'institutional software platforms designed and mentored' },
   { value: 10000, suffix: '', label: 'users on the transport system (approx.)', approx: true },
   { value: 2, suffix: '', label: 'Smart India Hackathon first prizes mentored' },
 ]
@@ -36,7 +37,7 @@ export const EXPERIENCE = [
     when: 'July 2013 to present',
     points: [
       'Head of the Faculty of Computing (CSE, IT, AI&DS) and Head of the CSE Department: academic planning, timetables, accreditation documentation and faculty coordination across three departments.',
-      'Lead designer and developer of 11 institutional software platforms.',
+      'Lead designer and mentor of 11 institutional software platforms, guiding the project teams.',
       'Placement Cell Coordinator (2014-2016) and Fine Arts Cell Coordinator; organiser of the WAVES cultural fest since 2014 and of 15+ FDPs, symposiums and workshops.',
     ],
   },
@@ -91,10 +92,9 @@ export const RESEARCH = {
   ],
 }
 
-export const SOFTWARE = {
+export const LEADERSHIP = {
   intro:
-    'I have designed and developed software applications for the institution, 11 platforms in all, covering administration, academics, transport, placement, hostel and admissions. They are built mainly on Angular and Node.js, with Docker where deployment needed it. I also built Class In-Charge, Library and Event Management Systems.',
-  stack: '',
+    'I was part of the team behind 11 institutional software platforms and led it as lead architect and designer, mentoring the project teams throughout. The platforms cover administration, academics, transport, placement, hostel and admissions, and are built mainly on Angular and Node.js, with Docker where deployment needed it. The team also delivered Class In-Charge, Library and Event Management Systems.',
   platforms: [
     'College Website (nscet.org)', 'IQ Arena', 'NSCET-Marks Hub', 'NEXUS ERP', 'Read Hive (college and school)',
     'Transport Management System', 'School Academic and Administrative Management System', 'Placement Management System',

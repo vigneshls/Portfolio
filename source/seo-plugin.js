@@ -18,13 +18,13 @@ export default function seo() {
     sameAs: ['https://github.com/vigneshls', 'https://orcid.org/0000-0003-3084-4821', 'https://lsisreviving.weebly.com'],
   }
   const desc =
-    'Vignesh L.S. - Assistant Professor and Head of the Faculty of Computing at NSCET, Theni. Ph.D. scholar in quantum computing and post-quantum cryptography. Designer and developer of institutional software platforms.'
+    'Vignesh L.S. - Academic and research portfolio. Assistant Professor and Head of the Faculty of Computing at NSCET, Theni. Ph.D. scholar in quantum computing and post-quantum cryptography. Led and mentored the design of institutional software platforms.'
   return {
     name: 'seo-inject',
     transformIndexHtml(html) {
       const tags = `
     <meta name="description" content="${desc}" />
-    <meta property="og:title" content="Vignesh L.S. | Computing, Security and Research" />
+    <meta property="og:title" content="Vignesh L.S. | Academic and Research Portfolio" />
     <meta property="og:description" content="${desc}" />
     <meta property="og:type" content="profile" />
     <script type="application/ld+json">${JSON.stringify(person)}</script>`
