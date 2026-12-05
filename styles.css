@@ -272,3 +272,8 @@ button.contact { font-family: inherit; }
 .themes [data-t='coral'] { background: linear-gradient(135deg, #f2384a, #c4007a); }
 .themes [data-t='sunny'] { background: linear-gradient(135deg, #e87800, #e0431f); }
 @media (max-width: 640px) { .themes span { display: none; } }
+
+.subjects { padding: 16px 18px; }
+.subjects .tags { margin: 0; gap: 8px; }
+.subjects .tags span { font-size: 0.82rem; padding: 6px 13px; }
+.subjects .tags span { background: var(--tint); color: var(--a); }
